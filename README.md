@@ -13,6 +13,7 @@ Open-source maker, automation engineer, and AI-agent builder. I build small, fas
 
 | Project | What it does |
 |---|---|
+| [`CSV Lens`](https://github.com/KastamonuAyisi/csvlens-offline) | Offline Python CLI for CSV quality checks, data cleaning and local reports; 17 synthetic-fixture tests passed |
 | [`agent-pixel`](https://github.com/KastamonuAyisi/agent-pixel) | Pixel-art live dashboard for AI coding agents (npm + PWA) |
 | [`local-rag`](https://github.com/KastamonuAyisi/local-rag) | Local semantic search with Ollama + SQLite, no internet needed |
 | [`bilsem-ogretmen`](https://github.com/KastamonuAyisi/bilsem-ogretmen) | Android AI study coach that guides with hints, not answers |
@@ -29,3 +30,5 @@ Everything here is free and open source. If a tool saved you time, consider supp
 ## Hire me
 
 Need a custom Rust CLI, an automation pipeline, or an AI-agent setup? Open an issue in any repo or reach out on GitHub.
+
+For freelance Python, Rust, CSV/data-reporting and automation work, see my [Bionluk profile](https://bionluk.com/aliefedogan). CSV Lens is a personal open-source project, not client work.
