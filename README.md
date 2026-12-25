@@ -13,8 +13,9 @@ Open-source maker, automation engineer, and AI-agent builder. I build small, fas
 
 | Project | What it does |
 |---|---|
-| [`CSV Lens`](https://github.com/KastamonuAyisi/csvlens-offline) | Offline Python CLI for CSV quality checks, data cleaning and local reports; 17 synthetic-fixture tests passed |
-| [`agent-pixel`](https://github.com/KastamonuAyisi/agent-pixel) | Pixel-art live dashboard for AI coding agents (npm + PWA) |
+| [`CSV Lens`](https://github.com/KastamonuAyisi/csvlens-offline) | Offline Python CLI for CSV quality checks, data cleaning and local reports; synthetic tests in Windows and Linux CI |
+| [`LogLens`](https://github.com/KastamonuAyisi/loglens-offline) | Offline Python CLI for authorized, redacted logs; fixed problem categories and no raw message snippets |
+| [`agent-pixel`](https://github.com/KastamonuAyisi/agent-pixel) | Pixel-art live dashboard for OpenCode agents, with GitHub installation and an installable PWA |
 | [`local-rag`](https://github.com/KastamonuAyisi/local-rag) | Local semantic search with Ollama + SQLite, no internet needed |
 | [`bilsem-ogretmen`](https://github.com/KastamonuAyisi/bilsem-ogretmen) | Android AI study coach that guides with hints, not answers |
 | [`yt-timestamps`](https://github.com/KastamonuAyisi/yt-timestamps) | Extract chapter timestamps from YouTube descriptions (Rust) |
