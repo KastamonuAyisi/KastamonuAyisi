@@ -1,6 +1,6 @@
 # Hi 👋 I'm KastamonuAyisi
 
-Open-source maker, automation engineer, and AI-agent builder. I build small, fast, dependency-light tools that make everyday work easier — then publish them all **free and MIT-licensed**.
+Open-source maker working with AI-assisted Rust tools, design and automation. I build small, dependency-light tools for everyday workflows. See each project for its own license and requirements.
 
 ## What I build
 
@@ -8,6 +8,16 @@ Open-source maker, automation engineer, and AI-agent builder. I build small, fas
 - 🤖 **AI agent tooling** — dashboards, automation, self-running pipelines
 - 📱 **Android apps** — education & study helpers
 - 🪟 **Windows utilities** — AutoHotkey helpers and more
+
+## Selected upstream contributions and design
+
+I contribute to [FigCraft](https://github.com/storytold/figcraft), an open-source design application. Selected merged pull requests:
+
+- [#3563 — Watch face starter (466×466 active and AOD)](https://github.com/storytold/figcraft/pull/3563)
+- [#3622 — Read-only watchface audit plugin example](https://github.com/storytold/figcraft/pull/3622)
+- [#3864 — Clearer export errors for missing parent folders](https://github.com/storytold/figcraft/pull/3864)
+
+[Selected UI/UX and graphic design work](https://kastamonuayisi.github.io/design/) — original AI-assisted personal concepts, not commissioned client work.
 
 ## Featured projects
 
@@ -24,7 +34,7 @@ Open-source maker, automation engineer, and AI-agent builder. I build small, fas
 
 ## Support
 
-Everything here is free and open source. If a tool saved you time, consider supporting my work:
+If an open-source tool saved you time, consider supporting my work:
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-KastamonuAyisi-ff69b4?logo=github&style=for-the-badge)](https://github.com/sponsors/KastamonuAyisi)
 
